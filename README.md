@@ -25,7 +25,7 @@ Dark and light theme previews of the optional starter grid: Date Time, Weather, 
 
 ## Installation
 ### From a built .rmskin package
-Build the package locally with `scripts\Build-Rmskin.ps1` (or use a package attached to a published release), then open `dist\Win11 Widgets_<version>.rmskin` with Rainmeter. The installer includes:
+Download the latest package from [Releases](https://github.com/GriffinBaxter/win11widgets/releases/latest), or build locally with `scripts\Build-Rmskin.ps1` and open `dist\Win11 Widgets_<version>.rmskin` with Rainmeter. The installer includes:
 - The `Win11 Widgets` skin folder, including `@Resources\LICENSE.txt` and `@Resources\CREDITS.txt`
 - An optional starter layout (`Win11 Widgets Starter`), a 3x2 grid of Medium cards: Date Time, Weather, Volume, CPU, Memory and Disk Space 1
 
