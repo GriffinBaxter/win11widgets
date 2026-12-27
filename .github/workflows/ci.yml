@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-package:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Parse PowerShell scripts
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Test-Scripts.ps1
+
+      - name: Lint skins
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Lint-Skins.ps1
+
+      - name: Build and validate .rmskin package
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Build-Rmskin.ps1 -SkipLint

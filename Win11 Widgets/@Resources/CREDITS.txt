@@ -1,0 +1,30 @@
+Win11 Widgets - Credits and licence notices
+==========================================
+
+Original Win10 Widgets
+  Created by TJ Markham (http://win10widgets.com).
+  The original skin files declare the Creative Commons
+  Attribution-NonCommercial-ShareAlike 4.0 International licence
+  (CC BY-NC-SA 4.0):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Upstream fork
+  Maintained by MinhThienDX and contributors.
+  Repository code is licensed under the MIT License. See LICENSE.txt
+  and the repository root LICENSE file.
+
+Win11 Widgets redesign and fork
+  Modifications by Griffin Baxter (2026), including the Windows 11 Fluent
+  redesign, Rainmeter 5.0 migration, native built-in measures, JSON Pointer
+  weather parsing, accessibility, reliability and packaging changes.
+
+Skin content and metadata inherited from Win10 Widgets remain subject to
+their upstream licence notices. Where a skin file declares
+License=Creative Commons BY-NC-SA 4.0, that licence applies to that content.
+MIT-licensed code is provided under LICENSE.txt. No relicensing of upstream
+content is claimed by this package.
+
+Weather data
+  Provided by Open-Meteo (https://open-meteo.com/).
+
+See the repository README.md for full credits and project details.

@@ -1,0 +1,27 @@
+Win11 Widgets - Layout Switcher
+===============================
+
+The Layout Switcher contains three modes:
+
+  A  Auto-layout: applies Layout 2 when more than one monitor is detected,
+     otherwise Layout 1. Auto applies layout changes when the monitor
+     configuration changes and when you explicitly choose Auto.
+  1  Loads Layout 1.
+  2  Loads Layout 2.
+
+A missing Layout 1 or Layout 2 cannot be loaded. The widget shows "?" and
+the tooltip explains that the target layout must be saved first. Save both
+layouts with the right-click menu before using Auto, Layout 1 or Layout 2.
+
+The icon shows a laptop for single-monitor auto mode and a monitor for
+multi-monitor auto mode.
+
+Right-click the widget to:
+  - Auto-layout, Load Layout 1, Load Layout 2
+  - Save current as Layout 1 / Layout 2
+  - Help
+
+Layout names default to "LayoutSwitcher1" and "LayoutSwitcher2". They can be
+changed in each Layout Switcher-*.ini file using the Layout1Name and
+Layout2Name variables. "Save current as Layout 1/2" copies your current
+Rainmeter.ini into the matching saved layout folder.
